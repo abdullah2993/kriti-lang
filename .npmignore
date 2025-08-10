@@ -1,0 +1,36 @@
+# Source files
+src/
+tsconfig*.json
+rollup.config.js
+
+# Development files
+.git/
+.gitignore
+jest.config.js
+
+# Test files
+**/__tests__/
+**/*.test.ts
+**/*.spec.ts
+
+# Build artifacts not needed in npm
+*.tsbuildinfo
+
+# Documentation source (if you have separate docs)
+docs/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
